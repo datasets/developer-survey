@@ -231,8 +231,7 @@
         ],
         "mark": {
           "type": "line",
-          "strokeWidth": 2.5,
-          "point": true
+          "strokeWidth": 2.5
         },
         "encoding": {
           "x": {
