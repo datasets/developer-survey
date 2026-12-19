@@ -1,0 +1,293 @@
+{
+  "name": "developer-survey",
+  "title": "Stack Overflow Developer Survey: Languages, Databases and AI Tools, 2017-2026",
+  "description": "Python has gone from a third of the developers answering Stack Overflow's survey in 2017 to 58% in 2026, TypeScript from 9% to 44%, and PostgreSQL has overtaken MySQL as the most used database. The share of respondents using each programming language (since 2017), database (since 2018) and web framework (since 2020), plus every published result of the 2026 survey's technology, AI, work and respondent chapters, from the Stack Overflow Developer Survey.",
+  "licenses": [
+    {
+      "name": "ODbL-1.0",
+      "path": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "title": "Open Data Commons Open Database License 1.0 (contents under the Database Contents License 1.0), as stated by Stack Overflow"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stack Overflow Developer Survey 2026, published aggregates (StackExchange/Survey, packages/archive/2026/json)",
+      "path": "https://github.com/StackExchange/Survey/tree/main/packages/archive/2026/json",
+      "version": "retrieved 2026-12-19"
+    },
+    {
+      "title": "Stack Overflow Developer Survey results",
+      "path": "https://survey.stackoverflow.co/2026"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "resources": [
+    {
+      "name": "languages-over-time",
+      "path": "data/languages-over-time.csv",
+      "title": "Share of developers using each programming language, 2017-2026",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "technology"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Survey year."
+          },
+          {
+            "name": "technology",
+            "type": "string",
+            "description": "Programming, scripting or markup language, as named in the survey."
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of that year's respondents to the question who said they did extensive development work with it over the past year, per cent."
+          }
+        ]
+      }
+    },
+    {
+      "name": "databases-over-time",
+      "path": "data/databases-over-time.csv",
+      "title": "Share of developers using each database, 2018-2026",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "technology"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Survey year."
+          },
+          {
+            "name": "technology",
+            "type": "string",
+            "description": "Database, as named in the survey."
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of that year's respondents to the question who said they did extensive development work with it over the past year, per cent."
+          }
+        ]
+      }
+    },
+    {
+      "name": "web-frameworks-over-time",
+      "path": "data/web-frameworks-over-time.csv",
+      "title": "Share of developers using each web framework, 2020-2026",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "technology"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Survey year."
+          },
+          {
+            "name": "technology",
+            "type": "string",
+            "description": "Web framework or technology, as named in the survey."
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of that year's respondents to the question who said they did extensive development work with it over the past year, per cent."
+          }
+        ]
+      }
+    },
+    {
+      "name": "results-2026",
+      "path": "data/results-2026.csv",
+      "title": "Every published answer share, Stack Overflow Developer Survey 2026",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "row"
+        ],
+        "fields": [
+          {
+            "name": "row",
+            "type": "integer",
+            "description": "Row number, in the order Stack Overflow published the results."
+          },
+          {
+            "name": "chapter",
+            "type": "string",
+            "description": "Survey chapter: technology, ai, work or methodology (who answered)."
+          },
+          {
+            "name": "question_id",
+            "type": "string",
+            "description": "Stack Overflow's short name for the question."
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "description": "Question wording."
+          },
+          {
+            "name": "group_type",
+            "type": "string",
+            "description": "Respondent group the share is for: all, by years of work experience, or another slice Stack Overflow published."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Respondent group, as labelled by Stack Overflow (e.g. All Respondents)."
+          },
+          {
+            "name": "group_respondents",
+            "type": "integer",
+            "description": "Respondents in that group who answered the question."
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "description": "For grid questions, the row of the grid (e.g. a tool or a task); blank otherwise."
+          },
+          {
+            "name": "response",
+            "type": "string",
+            "description": "Answer option."
+          },
+          {
+            "name": "count",
+            "type": "integer",
+            "description": "Respondents choosing it, where published."
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of the group choosing it, per cent."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "languages",
+      "title": "Python and TypeScript have climbed while Java slipped: developers using each language, 2017-2026",
+      "description": "Share of Stack Overflow Developer Survey respondents who did extensive development work in each language over the past year, per cent, 2017-2026. Respondents are self-selected and the survey changes from year to year.",
+      "resources": [
+        "languages-over-time"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": {
+              "field": "technology",
+              "oneOf": [
+                "JavaScript",
+                "Python",
+                "TypeScript",
+                "Java",
+                "Rust"
+              ]
+            }
+          },
+          {
+            "calculate": "isDate(datum.year) ? year(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.share_pct)",
+            "as": "pct"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2.5,
+          "point": true
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                2017,
+                2026
+              ]
+            },
+            "axis": {
+              "title": null,
+              "format": "d",
+              "tickCount": 10
+            }
+          },
+          "y": {
+            "field": "pct",
+            "type": "quantitative",
+            "axis": {
+              "title": "Developers using it (%)"
+            }
+          },
+          "color": {
+            "field": "technology",
+            "type": "nominal",
+            "title": "Language",
+            "sort": [
+              "JavaScript",
+              "Python",
+              "TypeScript",
+              "Java",
+              "Rust"
+            ],
+            "scale": {
+              "range": [
+                "#ca8a04",
+                "#2563eb",
+                "#0891b2",
+                "#dc2626",
+                "#7c3aed"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "technology",
+              "title": "Language"
+            },
+            {
+              "field": "yr",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "pct",
+              "type": "quantitative",
+              "format": ".0f",
+              "title": "%"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

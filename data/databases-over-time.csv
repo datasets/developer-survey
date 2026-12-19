@@ -1,0 +1,179 @@
+year,technology,share_pct
+2018,MySQL,58.7
+2018,Microsoft SQL Server,41.2
+2018,PostgreSQL,32.9
+2018,MongoDB,25.9
+2018,SQLite,19.7
+2018,Redis,18.0
+2018,Elasticsearch,14.1
+2018,MariaDB,13.4
+2018,Oracle,11.1
+2018,Cosmos DB,7.9
+2018,Cassandra,3.7
+2018,IBM DB2,2.5
+2018,Neo4J,2.4
+2018,BigQuery,2.1
+2019,MySQL,54.0
+2019,PostgreSQL,34.3
+2019,Microsoft SQL Server,32.8
+2019,SQLite,31.6
+2019,MongoDB,25.5
+2019,Redis,18.6
+2019,MariaDB,16.5
+2019,Oracle,16.5
+2019,Elasticsearch,14.3
+2019,Firebase Realtime Database,12.8
+2019,Dynamodb,6.2
+2019,Cassandra,3.5
+2020,MySQL,55.6
+2020,PostgreSQL,36.1
+2020,Microsoft SQL Server,33.0
+2020,SQLite,31.2
+2020,MongoDB,26.4
+2020,Redis,18.3
+2020,MariaDB,16.8
+2020,Oracle,16.5
+2020,Elasticsearch,13.8
+2020,Dynamodb,7.1
+2020,Cassandra,3.3
+2020,IBM DB2,2.9
+2021,MySQL,50.2
+2021,PostgreSQL,40.4
+2021,SQLite,32.2
+2021,MongoDB,27.7
+2021,Microsoft SQL Server,26.9
+2021,Redis,20.7
+2021,MariaDB,17.2
+2021,Elasticsearch,13.3
+2021,Oracle,12.6
+2021,Dynamodb,7.3
+2021,Cassandra,2.7
+2021,IBM DB2,2.0
+2022,MySQL,46.9
+2022,PostgreSQL,43.6
+2022,SQLite,32.0
+2022,MongoDB,28.3
+2022,Microsoft SQL Server,26.9
+2022,Redis,22.1
+2022,MariaDB,17.9
+2022,Elasticsearch,12.2
+2022,Oracle,11.5
+2022,Firebase Realtime Database,8.7
+2022,Dynamodb,8.3
+2022,Cloud Firestore,7.5
+2022,Cassandra,2.7
+2022,Neo4J,2.1
+2022,IBM DB2,2.0
+2023,PostgreSQL,45.6
+2023,MySQL,41.1
+2023,SQLite,30.9
+2023,Microsoft SQL Server,25.5
+2023,MongoDB,25.5
+2023,Redis,20.4
+2023,MariaDB,17.6
+2023,Elasticsearch,13.4
+2023,Oracle,9.8
+2023,Dynamodb,8.9
+2023,Cloud Firestore,6.4
+2023,Firebase Realtime Database,6.4
+2023,BigQuery,4.5
+2023,Microsoft Access,4.3
+2023,H2,3.7
+2023,Cosmos DB,3.5
+2023,Supabase,2.8
+2023,InfluxDB,2.7
+2023,Cassandra,2.5
+2023,Snowflake,2.4
+2023,Neo4J,1.9
+2023,IBM DB2,1.9
+2023,Clickhouse,1.1
+2023,Cockroachdb,1.0
+2023,DuckDB,0.6
+2023,Datomic,0.3
+2024,PostgreSQL,48.7
+2024,MySQL,40.3
+2024,SQLite,33.1
+2024,Microsoft SQL Server,25.3
+2024,MongoDB,24.8
+2024,Redis,20.0
+2024,MariaDB,17.2
+2024,Elasticsearch,12.5
+2024,Oracle,10.1
+2024,Dynamodb,7.9
+2024,Firebase Realtime Database,5.8
+2024,Cloud Firestore,5.4
+2024,BigQuery,4.8
+2024,Microsoft Access,4.2
+2024,Supabase,4.0
+2024,H2,3.8
+2024,Cosmos DB,3.3
+2024,Snowflake,2.6
+2024,InfluxDB,2.5
+2024,Cassandra,2.4
+2024,Databricks SQL,1.9
+2024,Neo4J,1.9
+2024,Clickhouse,1.7
+2024,IBM DB2,1.7
+2024,DuckDB,1.4
+2024,Cockroachdb,1.0
+2024,Datomic,0.4
+2025,PostgreSQL,55.6
+2025,MySQL,40.5
+2025,SQLite,37.5
+2025,Microsoft SQL Server,30.1
+2025,Redis,28.0
+2025,MongoDB,24.0
+2025,MariaDB,22.5
+2025,Elasticsearch,16.7
+2025,Oracle,10.6
+2025,Dynamodb,9.8
+2025,BigQuery,6.5
+2025,Supabase,6.0
+2025,Cloud Firestore,5.7
+2025,H2,5.0
+2025,Firebase Realtime Database,5.0
+2025,Microsoft Access,4.8
+2025,Cosmos DB,4.6
+2025,Snowflake,4.1
+2025,InfluxDB,3.7
+2025,Databricks SQL,3.4
+2025,DuckDB,3.3
+2025,Cassandra,2.9
+2025,Neo4J,2.7
+2025,Valkey,2.4
+2025,Clickhouse,2.4
+2025,IBM DB2,2.4
+2025,Amazon Redshift,2.3
+2025,Pocketbase,1.0
+2025,Cockroachdb,1.0
+2025,Datomic,0.6
+2026,PostgreSQL,57.9
+2026,SQLite,42.1
+2026,MySQL,35.1
+2026,Redis,28.3
+2026,Microsoft SQL Server,27.1
+2026,MariaDB,20.3
+2026,MongoDB,19.0
+2026,Elasticsearch,14.8
+2026,Oracle,9.4
+2026,Dynamodb,9.3
+2026,Supabase,7.7
+2026,BigQuery,6.7
+2026,DuckDB,5.7
+2026,Valkey,5.0
+2026,Cloud Firestore,4.8
+2026,H2,4.7
+2026,Snowflake,4.5
+2026,Cosmos DB,4.3
+2026,Databricks SQL,4.2
+2026,Firebase Realtime Database,4.2
+2026,Microsoft Access,4.0
+2026,InfluxDB,3.6
+2026,Clickhouse,3.6
+2026,Neo4J,2.8
+2026,Cassandra,2.5
+2026,IBM DB2,2.2
+2026,Amazon Redshift,2.2
+2026,Pocketbase,1.1
+2026,Cockroachdb,1.0
+2026,Datomic,0.5
