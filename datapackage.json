@@ -149,7 +149,7 @@
           {
             "name": "group_type",
             "type": "string",
-            "description": "Respondent group the share is for: all, by years of work experience, or another slice Stack Overflow published."
+            "description": "Kind of respondent group the share is for, Stack Overflow's code: all (all respondents), workexp (years of work experience), technologyseries, aiseries or aifreqgroup (subsets defined by another answer, labelled in group)."
           },
           {
             "name": "group",
@@ -164,7 +164,7 @@
           {
             "name": "series",
             "type": "string",
-            "description": "For grid questions, the row of the grid (e.g. a tool or a task); blank otherwise."
+            "description": "For grid questions, the row or column of the grid (e.g. a tool, a task or an opinion; for AIImpact the opinion is here and the task in response); blank otherwise."
           },
           {
             "name": "response",
@@ -179,7 +179,17 @@
           {
             "name": "share_pct",
             "type": "number",
-            "description": "Share of the group choosing it, per cent."
+            "description": "Share of the group choosing it, per cent; blank for the salary rows."
+          },
+          {
+            "name": "median_salary_usd",
+            "type": "number",
+            "description": "Median yearly salary in US dollars of the respondents in the row (Compensation questions only)."
+          },
+          {
+            "name": "mean_years_experience",
+            "type": "number",
+            "description": "Mean years of professional coding experience of the respondents in the row (salary-by-role and salary-by-country questions only)."
           }
         ]
       }

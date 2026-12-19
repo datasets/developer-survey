@@ -46,11 +46,12 @@ def main():
                 s = slices[x["slice"]]
                 out.append([c, qname, clean(q["meta"]["question"]), s["slice_type"], s["slice_value"], s["n"],
                             x["series"] or "", x["response"], "" if x["count"] is None else x["count"],
-                            "" if x["pct"] is None else f"{100 * x['pct']:.1f}"])
+                            "" if x["pct"] is None else f"{100 * x['pct']:.1f}",
+                            x.get("median_yearly_salary_usd", ""), x.get("mean_prof_years", "")])
     assert len(out) > 3000, len(out)
     with open(ROOT / "data" / "results-2026.csv", "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["row", "chapter", "question_id", "question", "group_type", "group", "group_respondents", "series", "response", "count", "share_pct"])
+        w.writerow(["row", "chapter", "question_id", "question", "group_type", "group", "group_respondents", "series", "response", "count", "share_pct", "median_salary_usd", "mean_years_experience"])
         w.writerows([i, *r] for i, r in enumerate(out, 1))
     print(f"{len(out)} 2026 result rows; time series written")
 
